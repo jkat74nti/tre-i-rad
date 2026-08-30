@@ -1,6 +1,7 @@
 # Tre-i-rad – Algoritmen
 
 Interaktiv webbapp för Lektion 1 i gymnasiekursen i AI. Appen visar hur en enkel, regelbaserad algoritm spelar tre-i-rad – regel för regel.
+Öppna https://jkat74nti.github.io/tre-i-rad/ 
 
 ## Syfte
 
